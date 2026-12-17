@@ -65,6 +65,13 @@
  {
   "page": "content-authoring-guide.html",
   "pageTitle": "Content Authoring Guide",
+  "anchor": "10-word-clouds",
+  "heading": "10. Opening questions (word clouds)",
+  "text": "A word cloud asks every learner the same short question, then shows them everyone's answers at once, with the most common words largest. It is the opening question of a lecture: it asks what learners already think, before the first video tells them. Put it before the lecture's first video. Ask for what learners think, not for a fact: a question with one right answer gives a cloud of one word. Ask a question a few words can answer. Use a term learners already know, not the one the lecture is about to define. Ask one thing. Keep the instructions sentence: the number in \"Submit up to three answers\" is the number of answer boxes. Works well: What comes to mind when you hear \"climate\"? Which word best describes how you feel about artificial intelligence today? Name one place you have seen a semiconductor at work. Avoid: a quiz question with one right answer, a question that needs sentences, a term the lecture has not taught yet. Answers are not graded."
+ },
+ {
+  "page": "content-authoring-guide.html",
+  "pageTitle": "Content Authoring Guide",
   "anchor": "appendix-biology-terminology",
   "heading": "Appendix — Biology terminology",
   "text": "Biology-specific terminology conventions — apply these only where the content covers biology. \"PCR\", not \"PCR reaction\" (the R already means \"reaction\"); same for qPCR/RT-PCR/ddPCR. \"the active site of the protein\", not the possessive \"the protein's active site\"; likewise \"the position of the gene\", \"the structure of DNA\". Introduce the method as \"dideoxy (Sanger) sequencing\" on first use. A trait"
@@ -1873,7 +1880,7 @@
   "pageTitle": "Preview Your Module",
   "anchor": "see-it-as-learners-do",
   "heading": "See it as learners do",
-  "text": "Switch between two looks with Simple and edX at the top of the page. Simple shows the course outline on the left, the page in the middle, and To fix in the document on the right. edX is laid out like the course’s own learning page: the breadcrumb at the top (select a section or subsection name to jump to another), the row of pages in the subsection, and Previous and Next. Select Course in the breadcrumb to see the course outline, and Resume to return to the page you were on. Move between pages with Previous and Next, or select a page in the outline. The preview remembers which page you were on, and returns you there the next time you open the same document. Problems show their questions, choices, Submit button, and attempts as learners see them, but you cannot answer them in the preview. Select Preview the answer under a problem to see the answer and explanation that learners see once they finish it. Videos show where they will play, and say when a video still needs its ID set in Studio."
+  "text": "Switch between two looks with Simple and edX at the top of the page. Simple shows the course outline on the left, the page in the middle, and To fix in the document on the right. edX is laid out like the course’s own learning page: the breadcrumb at the top (select a section or subsection name to jump to another), the row of pages in the subsection, and Previous and Next. Select Course in the breadcrumb to see the course outline, and Resume to return to the page you were on. Move between pages with Previous and Next, or select a page in the outline. The preview remembers which page you were on, and returns you there the next time you open the same document. Problems show their questions, choices, Submit button, and attempts as learners see them, but you cannot answer them in the preview. Select Preview the answer under a problem to see the answer and explanation that learners see once they finish it. Videos show where they will play, and say when a video still needs its ID set in Studio. A word cloud shows its question and its answer boxes, as many as the question asks for, so check the count there. The cloud itself appears only in the course, once learners have answered."
  },
  {
   "page": "preview-your-module.html",
@@ -1892,9 +1899,23 @@
  {
   "page": "module-template-headings.html",
   "pageTitle": "Authoring a UL Module",
+  "anchor": "opening-question",
+  "heading": "An opening question page",
+  "text": "Name the page with a Heading 3, then write one line under it. A word cloud: learners type a few words, then see everyone's answers, the most common largest. [word cloud] What comes to mind when you hear \"climate\"? Summarize your thoughts in three words or less. Submit up to three answers. After submission, you will see a word cloud of responses from everyone. Change the question and keep the rest: the marker first, the whole thing on one line. The number in Submit up to three answers is the number of answer boxes."
+ },
+ {
+  "page": "module-template-headings.html",
+  "pageTitle": "Authoring a UL Module",
   "anchor": "text-blocks",
   "heading": "Text and pictures between problems",
   "text": "On a page with problems, every line after a problem is read as part of that problem, up to the next Problem Type:. A passage or a figure written there ends up in the problem's explanation, behind Show Answer. To show it on the page as text, do one of these: Give it a Heading 4, when the text has a title. The heading ends the problem, is shown above the text, and names the text component in Studio. Start its first line with [TEXT], when it has no title. Explanation: …the end of the problem before it. [TEXT] The council meets again in spring to review the plan. Here is the city map. File Name: City_Map Alt Text: A map of Manabe City showing its three districts. [the picture, pasted here] The map shows three districts, each with its own flood risk. Problem Type: multiple choice The text runs to the next Problem Type:, heading, or marker. Everything up to there is one text component, with its pictures where you put them. Heading 4, not Heading 3. A Heading 3 starts a new page. A page with no problems needs no marker. Overview, lecture text, and Summary pages are text already. Setup for the next question goes just above its Problem Type:, with no [TEXT]. It is shown above that question, as part of the problem. Do not use a text box. The converter cannot read text inside a text box (Insert › Text Box in Word). It only reports that one was left out. Type the text as ordinary paragraphs."
+ },
+ {
+  "page": "module-template-tables.html",
+  "pageTitle": "Authoring a UL Module in Tables",
+  "anchor": "opening-question",
+  "heading": "An opening question row",
+  "text": "The left cell names the page; the right cell holds one line. A word cloud: learners type a few words, then see everyone's answers, the most common largest. [word cloud] What comes to mind when you hear \"climate\"? Summarize your thoughts in three words or less. Submit up to three answers. After submission, you will see a word cloud of responses from everyone. Change the question and keep the rest: the marker first, the whole thing on one line. The number in Submit up to three answers is the number of answer boxes."
  },
  {
   "page": "module-template-tables.html",
@@ -1957,7 +1978,7 @@
   "pageTitle": "Formatting & Markers",
   "anchor": "word-cloud",
   "heading": "[word cloud]: the opening question",
-  "text": "Write the marker, then the prompt, then the instructions, all on one line: [word cloud] What comes to mind when you hear \"climate\"? Summarize your thoughts in three words or less. Submit up to three answers. After submission, you will see a word cloud of responses from everyone. The prompt goes after the brackets, not inside them. [word cloud: What comes to mind?] is not read as a word cloud. It i"
+  "text": "Write the marker, then the prompt, then the instructions, all on one line: [word cloud] What comes to mind when you hear \"climate\"? Summarize your thoughts in three words or less. Submit up to three answers. After submission, you will see a word cloud of responses from everyone. The prompt goes after the brackets, not inside them. [word cloud: What comes to mind?] is not read as a word cloud. It i Without that sentence there is one box. The line shows above the answer boxes, as plain text. Writing a question that works: Opening questions (word clouds) in the Content Authoring Guide. A sample is in each template."
  },
  {
   "page": "formatting-and-markers.html",
