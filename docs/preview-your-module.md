@@ -61,7 +61,10 @@ Problems show their questions, choices, Submit button, and attempts as
 learners see them, but you cannot answer them in the preview. Select
 **Preview the answer** under a problem to see the answer and explanation
 that learners see once they finish it. Videos show where they will play,
-and say when a video still needs its ID set in Studio.
+and say when a video still needs its ID set in Studio. A word cloud shows
+its question and its answer boxes, as many as the question asks for, so
+check the count there. The cloud itself appears only in the course, once
+learners have answered.
 
 ## Fix what it finds
 

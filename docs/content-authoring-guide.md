@@ -19,6 +19,7 @@ On this page
 - [7. Problem explanations](#7-problem-explanations)
 - [8. Formatting](#8-formatting)
 - [9. Accessibility](#9-accessibility)
+- [10. Opening questions (word clouds)](#10-word-clouds)
 - [Appendix — Biology terminology](#appendix-biology-terminology)
 - [Appendix — platform settings](#appendix-platform-settings-not-authoring)
 - [Appendix — reference lists](#appendix-reference-lists)
@@ -294,6 +295,54 @@ bracketed markers — is in [Formatting & Markers](formatting-and-markers.html).
   (`\(2 \times 2\)`). Standalone Greek letters, relational operators (`≤ ≥ ≠ ±`),
   temperature degrees, and ordinals (`1st`) are fine in HTML. Full matrix:
   [Accessible Math & Science Markup](math-markup.html).
+
+## 10. Opening questions (word clouds)
+
+A word cloud asks every learner the same short question, then shows them
+everyone's answers at once, with the most common words largest. It is the
+opening question of a lecture: it asks what learners already think, before
+the first video tells them.
+
+How to write the line, and what each part of it does:
+[`[word cloud]`: the opening question](formatting-and-markers.html#word-cloud).
+A sample to copy is in each template:
+[headings](module-template-headings.html#opening-question) ·
+[tables](module-template-tables.html#opening-question).
+
+- **Put it before the lecture's first video.** After the video, learners
+  repeat what they were just told, and the cloud shows the lecture back to
+  itself.
+- **Ask for what learners think, not for a fact.** A question with one right
+  answer gives a cloud of one word. "What comes to mind when you hear
+  'climate'?" has no wrong answer, so everyone can take part.
+- **Ask a question a few words can answer.** The cloud counts words and short
+  phrases. A question that needs a sentence ("Why does the climate change?")
+  gives answers that never match each other, so nothing grows large.
+- **Use a term learners already know.** They have not watched the lecture
+  yet. Ask about the everyday word ("vaccine"), not the one the lecture is
+  about to define ("adjuvant").
+- **Ask one thing.** "What do you think of when you hear 'cell', and where
+  did you learn it?" gets answers to either half, mixed in one cloud.
+- **Keep the instructions sentence.** It tells learners how many answers to
+  give and that they will see everyone's afterwards. The template carries the
+  standard wording; the number in "Submit up to three answers" is the number
+  of answer boxes.
+
+| Works well | Why |
+| --- | --- |
+| What comes to mind when you hear "climate"? | Open, and one to three words answer it. |
+| Which word best describes how you feel about artificial intelligence today? | Asks for an opinion in one word. |
+| Name one place you have seen a semiconductor at work. | Short, concrete, and many answers are right. |
+
+| Avoid | Why |
+| --- | --- |
+| What gas do plants take in during photosynthesis? | One right answer: it is a quiz question. Use a problem. |
+| Explain how vaccines train the immune system. | Needs sentences, which a word cloud cannot gather. |
+| What is an adjuvant? | Uses a term the lecture has not taught yet. |
+
+Answers are not graded, and nothing a learner types is marked right or
+wrong. See how it will look, with its answer boxes, in
+[Preview Your Module](preview-your-module.html#see-it-as-learners-do).
 
 ## Appendix — Biology terminology
 

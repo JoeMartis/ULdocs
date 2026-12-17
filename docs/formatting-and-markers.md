@@ -114,8 +114,11 @@ Write the marker, then the prompt, then the instructions, all on one line:
 ```
 
 - **The prompt goes after the brackets, not inside them.** `[word cloud: What comes to mind?]` is not read as a word cloud. It is shown as written, and the conversion report says so.
-- **"Submit up to three answers" sets the number of boxes.** Change the number there to change how many answers a learner gives.
+- **"Submit up to three answers" sets the number of boxes.** Change the number there to change how many answers a learner gives. Without that sentence there is one box, unless the line says "in three words" or the like, which is then taken for the number.
 - **Every word is yours.** The converter adds nothing, so the template's standard instructions stay as written unless you change them.
+- **The line shows above the answer boxes**, as plain text, on a page named by the heading or the row it is written under.
+
+Writing a question that works, with examples: [Opening questions (word clouds)](content-authoring-guide.html#10-word-clouds). A sample in place: [headings template](module-template-headings.html#opening-question) · [tables template](module-template-tables.html#opening-question).
 
 ### `[embed: …]`: a page from another site
 
